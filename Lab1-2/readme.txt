@@ -1,0 +1,4 @@
+Aim: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+Concept Used:
+GCC (GNU Compiler Collection) is a free C compiler and Code::Blocks is an open-source IDE that bundles an editor, compiler and debugger. After installing Code::Blocks (with the MinGW/GCC compiler) a new Console Application project is created, the source file is saved with a .c extension and the program is built (F9) and run.
+Program structure: preprocessor directive (#include <stdio.h>), the main() function where execution starts, statements ending with a semicolon, and return 0 to report successful execution. Compilation flow: source code (.c) → preprocessing → compilation → assembly → linking → executable (.exe/.out). From the command line the program is compiled using: gcc hello.c -o hello and run using ./hello.
