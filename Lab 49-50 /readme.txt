@@ -1,0 +1,3 @@
+Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+Concept Used:
+An array stores multiple values of the same type in contiguous memory locations and its elements are accessed using an index starting from 0. A one-dimensional array is traversed with a single loop to find the total, average, highest and lowest value. A two-dimensional array is a table of rows and columns accessed as a[i][j]; in matrix addition the elements at the same position of two matrices are added, c[i][j] = a[i][j] + b[i][j].
