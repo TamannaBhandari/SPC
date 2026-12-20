@@ -1,0 +1,5 @@
+Aim: Practice while an array of integers is given, find all duplicates in the array.
+Concept Used:
+To find the duplicate elements every element is compared with the elements after it using nested loops.
+A separate array (visited) marks the elements that have already been counted so that each duplicate
+value is displayed only once along with the number of times it occurs.
