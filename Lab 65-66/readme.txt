@@ -1,0 +1,3 @@
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+Concept Used:
+The header <string.h> provides string handling functions: strlen() returns the length of a string, strcat() appends one string to another, strcpy() copies a string into another, and strcmp() compares two strings (0 if equal, negative or positive otherwise). strrev() is not part of standard C, so a user-defined function reverseString() is written. A menu-driven program uses a do-while loop with a switch statement so that the user can repeat the operations until Exit is chosen.
